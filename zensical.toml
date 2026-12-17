@@ -29,6 +29,7 @@ nav = [
 #    { "Reference" = "reference.md" },
 
     { "Weekly Journal" = [
+        { "Week 51" = "weeklys/week-51.md" },
         { "Week 50" = "weeklys/week-50.md" },
         { "Week 49" = "weeklys/week-49.md" },
         { "Week 48" = "weeklys/week-48.md" },
